@@ -1,0 +1,161 @@
+[
+  {
+    "law_name": "건축법",
+    "unit_type": "조",
+    "unit_number": "3조",
+    "unit_path": "제3조",
+    "full_id": "건축법::제3조",
+    "parent_id": "건축법",
+    "title": "적용 제외",
+    "content": "제3조(적용 제외)",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 1}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "항",
+    "unit_number": "①",
+    "unit_path": "제3조_①",
+    "full_id": "건축법::제3조::①",
+    "parent_id": "건축법::제3조",
+    "title": null,
+    "content": "다음 각 호의 어느 하나에 해당하는 건축물에는 이 법을 적용하지 아니한다.",
+    "revision_dates": [
+      "2016. 1. 19.",
+      "2019. 11. 26."
+    ],
+    "metadata": "{\"line_number\": 1}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "호",
+    "unit_number": "1",
+    "unit_path": "제3조_①_제1호",
+    "full_id": "건축법::제3조::①::제1호",
+    "parent_id": "건축법::제3조::①",
+    "title": null,
+    "content": "「문화유산의 보존 및 활용에 관한 법률」에 따른 지정문화유산이나 임시지정문화유산",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 2, \"referenced_laws\": [\"문화유산의 보존 및 활용에 관한 법률\"]}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "호",
+    "unit_number": "2",
+    "unit_path": "제3조_①_제2호",
+    "full_id": "건축법::제3조::①::제2호",
+    "parent_id": "건축법::제3조::①",
+    "title": null,
+    "content": "철도나 궤도의 선로 부지(敷地)에 있는 다음 각 목의 시설",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 3, \"referenced_laws\": []}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "목",
+    "unit_number": "가",
+    "unit_path": "제3조_①_제2호_가목",
+    "full_id": "건축법::제3조::①::제2호::가목",
+    "parent_id": "건축법::제3조::①::제2호",
+    "title": null,
+    "content": "운전보안시설",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 4}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "목",
+    "unit_number": "나",
+    "unit_path": "제3조_①_제2호_나목",
+    "full_id": "건축법::제3조::①::제2호::나목",
+    "parent_id": "건축법::제3조::①::제2호",
+    "title": null,
+    "content": "철도 선로의 위나 아래를 가로지르는 보행시설",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 5}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "목",
+    "unit_number": "다",
+    "unit_path": "제3조_①_제2호_다목",
+    "full_id": "건축법::제3조::①::제2호::다목",
+    "parent_id": "건축법::제3조::①::제2호",
+    "title": null,
+    "content": "플랫폼",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 6}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "호",
+    "unit_number": "3",
+    "unit_path": "제3조_①_제3호",
+    "full_id": "건축법::제3조::①::제3호",
+    "parent_id": "건축법::제3조::①",
+    "title": null,
+    "content": "고속도로 통행료 징수시설",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 7, \"referenced_laws\": []}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "항",
+    "unit_number": "②",
+    "unit_path": "제3조_②",
+    "full_id": "건축법::제3조::②",
+    "parent_id": "건축법::제3조",
+    "title": null,
+    "content": "「국토의 계획 및 이용에 관한 법률」에 따른 도시지역 외의 지역은 제44조부터 제47조까지를 적용하지 아니한다.",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 8}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "조",
+    "unit_number": "4조",
+    "unit_path": "제4조",
+    "full_id": "건축법::제4조",
+    "parent_id": "건축법",
+    "title": "건축위원회",
+    "content": "제4조(건축위원회)",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 10}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "항",
+    "unit_number": "①",
+    "unit_path": "제4조_①",
+    "full_id": "건축법::제4조::①",
+    "parent_id": "건축법::제4조",
+    "title": null,
+    "content": "국토교통부장관, 시ㆍ도지사 및 시장ㆍ군수ㆍ구청장은 다음 각 호의 사항을 심의하기 위하여 건축위원회를 두어야 한다.",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 10}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "호",
+    "unit_number": "1",
+    "unit_path": "제4조_①_제1호",
+    "full_id": "건축법::제4조::①::제1호",
+    "parent_id": "건축법::제4조::①",
+    "title": null,
+    "content": "이 법과 조례의 제정ㆍ개정 및 시행에 관한 중요 사항",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 11, \"referenced_laws\": []}"
+  },
+  {
+    "law_name": "건축법",
+    "unit_type": "호",
+    "unit_number": "2",
+    "unit_path": "제4조_①_제2호",
+    "full_id": "건축법::제4조::①::제2호",
+    "parent_id": "건축법::제4조::①",
+    "title": null,
+    "content": "건축물의 건축등과 관련된 분쟁의 조정",
+    "revision_dates": [],
+    "metadata": "{\"line_number\": 12, \"referenced_laws\": []}"
+  }
+]
